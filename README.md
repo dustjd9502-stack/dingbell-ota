@@ -10,6 +10,6 @@ Reference link:
 
 https://cafe.naver.com/carandroid
 
-https://cafe.naver.com/carandroid/165590
+https://cafe.naver.com/carandroid/169801
 
 https://namu.wiki/w/%EC%A1%B8%EC%9D%8C%EC%95%8C%EB%A6%AC%EB%AF%B8#s-2.2
